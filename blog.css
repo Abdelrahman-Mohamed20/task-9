@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+.icons ul li a {
+  margin-left: 15px}
+
+header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.w-35{
+    width: 35%;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 22px;
+  color: #c49c63;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+header nav ul li {
+  display: inline-block;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+.main-color-text{
+    color:  #9F9F9F;
+
+}
+.icon-photo{
+    inline-size: block}
+.d-flex{
+    display: flex;
+    flex-wrap: nowrap;
+    text-align: center;
+}
+.my-5{
+    margin-top: 4rem;
+}
+.j-s-between{
+    justify-content:space-between;
+    text-align:justify;
+}
+.hero {
+  background: url('Rectangle\ 1.png') no-repeat center center/cover;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+mx-5{
+    margin: 2rem;}
+
+.hero h1 {
+  font-size: 36px;
+  color: #333;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: #666;
+}
+
+.container {
+  width: 80%;
+  margin: 50px auto;
+  display: flex;
+  gap: 40px;
+}
+
+.blog-content {
+  flex: 3;
+}
+
+.blog-card {
+  margin-bottom: 40px;
+}
+
+.blog-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.blog-card .meta {
+  font-size: 13px;
+  color: #777;
+  margin: 10px 0;
+}
+
+.blog-card h2 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.blog-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.blog-card a {
+  text-decoration: none;
+  color: #c49c63;
+  font-weight: bold;
+}
+
+.sidebar {
+  flex: 1;
+}
+.w-25{
+    width: 3%;
+}
+
+.sidebar .search {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.sidebar .search input {
+  border: none;
+  padding: 10px;
+  width: 100%;
+}
+
+.sidebar .search button {
+  background: #c49c63;
+  border: none;
+  padding: 10px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.sidebar h3 {
+  margin: 20px 0 10px;
+  font-size: 18px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #444;
+  cursor: pointer;
+}
+
+.pagination {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.pagination button {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  margin: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.pagination .active {
+  background: #c49c63;
+  color: #fff;
+  border-color: #c49c63;
+}
+
+.features {
+  background: #fdf7f0;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 50px;
+  margin-top: 40px;
+}
+
+.features div {
+  text-align: center;
+  font-size: 14px;
+}
+
+.features div strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+footer {
+  background: #f8f8f8;
+  padding: 30px 80px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #444;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer ul li {
+  margin-bottom: 6px;
+}
+
+footer .newsletter input {
+  padding: 8px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+footer .newsletter button {
+  padding: 8px 12px;
+  border: none;
+  background: #c49c63;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.copyright {
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  background: #fff;
+  border-top: 1px solid #eee;
+  color: #777;
+}

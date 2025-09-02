@@ -1,0 +1,177 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  width: 90%;
+}
+.container-fluid{
+  width: 100%;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+
+.d-flex{
+  display: flex;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2% 5%;
+  background: #fff;
+  border-bottom: 2px solid #eee;
+}
+.navbar .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #b68c2d;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+
+}
+.navbar ul li {
+  margin: 0 6%;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+.icons ul li a {
+  margin-left: 15px;
+  
+}
+
+/* Hero */
+.hero {
+  background: url('/imges/scandinavian-interior-mockup-wall-decal-background\ 1.png') no-repeat center center/cover;
+  height: 30rem;
+  display: flex;
+  align-items: center;
+  padding-left: 53%;
+}
+.hero-text {
+  background: #f9e9d0;
+  padding: 4%;
+  border-radius: 10px;
+  max-width: 25rem;
+  height: 20rem;
+}
+.hero-text h5 {
+  font-size: 14px;
+  color: #444;
+}
+.hero-text h1 {
+  font-size: 28px;
+  margin: 2% 0;
+  color: #b68c2d;
+}
+.hero-text p {
+  margin-bottom: 14%;
+}
+.btn {
+  background: #b68c2d;
+  color: #fff;
+  padding: 4% 5%;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Categories */
+.categories {
+  text-align: center;
+  padding: 3% 5%;
+}
+.category-group {
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+  margin-top: 4%;
+  height: 20rem;
+}
+.cat-card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+}
+.cat-card h3 {
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Products */
+.products {
+  padding: 5% 5%;
+  height: 100rem;
+
+}
+.product-grid {
+  display: flex;
+  /* gap: 2%; */
+  margin-top: 4%;
+  justify-content: space-between;
+  
+}
+.product-card {
+  border: 1px solid #eee;
+  position: relative;
+  backgroun+d: #fff;
+  
+  
+}
+.product-card img {
+  width: 100%;
+  
+}
+.product-card h3 {
+  margin: 4%  5px;
+}
+.product-card p {
+  font-size: 15px;
+  color: #666;
+}
+.price {
+  display: block;
+  margin-top: 3%;
+  font-weight: bold;
+}
+.price del {
+  font-size: 12px;
+  color: #999;
+  margin-left: 5px;
+}
+.discount, .new {
+  position: absolute;
+  top: 3%;
+  right: 5%;
+  background: #e63946;
+  color: #fff;
+  padding: 2% 3%;
+  border-radius: 5px;
+  font-size: 12px;
+}
+.new {
+  background: #2a9d8f;
+}
+
+#a {
+  background-color: #e63946;
+}
+.input-sh{
+  
+  color: #b68c2d;
+  margin: 4% 40%;
+  justify-content: center;
+  border-color: #b68c2d ;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Furniro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Furniro</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Checkout</h2>
+    <p>Home > Checkout</p>
+  </section>
+
+  <section class="checkout">
+    <div class="billing">
+      <h3>Billing details</h3>
+      <form>
+        <div class="row">
+          <input type="text" placeholder="First Name">
+          <input type="text" placeholder="Last Name">
+        </div>
+        <input type="text" placeholder="Company Name (Optional)">
+        <select>
+          <option>Sri Lanka</option>
+          <option>India</option>
+          <option>Pakistan</option>
+        </select>
+        <input type="text" placeholder="Street address">
+        <input type="text" placeholder="Town / City">
+        <select>
+          <option>Western Province</option>
+          <option>Central Province</option>
+        </select>
+        <input type="text" placeholder="ZIP code">
+        <input type="text" placeholder="Phone">
+        <input type="email" placeholder="Email address">
+        <textarea placeholder="Additional Information"></textarea>
+      </form>
+    </div>
+
+    <div class="summary">
+      <h3>Product</h3>
+      <div class="order-item">
+        <span>Asgaard sofa × 1</span>
+        <span>Rs. 250,000.00</span>
+      </div>
+      <div class="order-item">
+        <span>Subtotal</span>
+        <span>Rs. 250,000.00</span>
+      </div>
+      <div class="order-total">
+        <span>Total</span>
+        <span class="highlight">Rs. 250,000.00</span>
+      </div>
+
+      <div class="payment">
+        <label><input type="radio" name="pay" checked> Direct Bank Transfer</label>
+        <p class="note">Make your payment directly into our bank account. Please use your Order ID as the payment reference. Your order will not be shipped until the funds have cleared in our account.</p>
+        <label><input type="radio" name="pay"> Cash on Delivery</label>
+      </div>
+
+      <button class="btn">Place order</button>
+    </div>
+  </section>
+
+</body>
+</html>
